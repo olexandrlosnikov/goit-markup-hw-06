@@ -8,7 +8,10 @@
       rgba(46, 47, 66, 0.7) 0%,
       rgba(46, 47, 66, 0.7) 100%
     ),
-    url(../images/hero-bg.jpg);
+    image-set(
+      url(../images/mobile-hero-bg1x.jpg) 1x,
+      url(../images/mobile-hero-bg2x.jpg) 2x
+    );
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -56,6 +59,16 @@
   .hero-section {
     padding-bottom: 112px;
     padding-top: 112px;
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(46, 47, 66, 0.7) 0%,
+        rgba(46, 47, 66, 0.7) 100%
+      ),
+      image-set(
+        url(../images/tablet-hero-bg1x.jpg) 1x,
+        url(../images/tablet-hero-bg2x.jpg) 2x
+      );
   }
 
   .hero-title {
@@ -70,6 +83,16 @@
   .hero-section {
     padding-bottom: 188px;
     padding-top: 188px;
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(46, 47, 66, 0.7) 0%,
+        rgba(46, 47, 66, 0.7) 100%
+      ),
+      image-set(
+        url(../images/desktop-hero-bg1x.jpg) 1x,
+        url(../images/desktop-hero-bg2x.jpg) 2x
+      );
   }
 
   .hero-title {

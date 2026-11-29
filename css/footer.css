@@ -40,6 +40,9 @@
   letter-spacing: 0.02em;
   color: #f4f4fd;
   margin-top: 16px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
 }
 
 .social-box {
